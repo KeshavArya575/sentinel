@@ -41,4 +41,3 @@ class ModelClient:
             "duration": result.get("total_duration", 0) / 1e9,
             "done_reason": result.get("done_reason")
         }
-
