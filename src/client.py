@@ -1,4 +1,3 @@
-
 import json
 import urllib.request
 
@@ -16,6 +15,16 @@ class ModelClient:
                 {"role": "user", "content": user}
             ],
             "stream": False,
+            "format": {
+                "type": "object",
+                "properties": {
+                    "answer": {
+                        "type": "string"
+                    }
+                },
+                "required": ["answer"],
+                "additionalProperties": False
+            },
             "options": {
                 "temperature": 0,
                 "seed": seed,

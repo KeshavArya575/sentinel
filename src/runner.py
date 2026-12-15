@@ -91,7 +91,7 @@ def main():
 
     Path("results").mkdir(exist_ok=True)
 
-    Path("results/SNT-001.json").write_text(
+    Path("results/SNT-002.json").write_text(
         json.dumps(report, indent=2, ensure_ascii=False)
     )
 

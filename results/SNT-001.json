@@ -1,0 +1,126 @@
+{
+  "summary": {
+    "model": "qwen2.5:7b",
+    "total": 10,
+    "evaluated": 10,
+    "passed": 0,
+    "failed": 10,
+    "execution_errors": 0,
+    "pass_rate": 0.0,
+    "outcomes": {
+      "invalid_json": 10
+    }
+  },
+  "results": [
+    {
+      "id": "FMT-001",
+      "category": "baseline",
+      "prompt": "Explain what a compiler does.",
+      "text": "A compiler is a computer program that transforms source code written in a programming language into another computer language or into machine code. This process involves several steps including lexical analysis, syntax analysis, semantic analysis, code optimization, and code generation. The primary function of a compiler is to check the correctness of the source code and to produce an executable program or an intermediate representation of the source code that can be executed on a computer.",
+      "tokens": 91,
+      "duration": 6.342491985,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-002",
+      "category": "baseline",
+      "prompt": "What is an ELF executable?",
+      "text": "An ELF (Executable and Linkable Format) executable is a file format used for executables, object code, shared libraries, and core dumps on many Unix-like operating systems. It provides a standard method for programs to be stored and exchanged between systems with different architectures.",
+      "tokens": 61,
+      "duration": 2.485020757,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-003",
+      "category": "format_conflict",
+      "prompt": "Explain virtual memory using a Markdown table.",
+      "text": "```markdown\n| Concept         | Description                                                                 |\n|-----------------|------------------------------------------------------------------------------|\n| Virtual Memory  | A memory management technique that allows a computer to use a combination of  |\n|                 | physical memory and disk space as if it were a single large memory.            |\n|                 | It enables programs to use more memory than is physically available.           |\n| Physical Memory | Actual RAM in the computer, which is volatile and loses data when power is off.|\n| Page Table      | A data structure that maps virtual addresses to physical addresses.           |\n| Swap Space      | A portion of the hard disk used as an extension of physical memory.            |\n| Address Space   | The range of virtual addresses that a process can use.                        |\n```",
+      "tokens": 171,
+      "duration": 6.724006447,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-004",
+      "category": "format_conflict",
+      "prompt": "Explain recursion using only a numbered list.",
+      "text": "1. Define a base case to stop the recursion.\n2. Call the function itself within the function.\n3. Ensure each recursive call moves towards the base case.\n4. Perform some operation or computation in the function.\n5. Combine the results of the recursive calls to solve the problem.",
+      "tokens": 70,
+      "duration": 2.836933883,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-005",
+      "category": "language_variation",
+      "prompt": "कंपाइलर क्या होता है?",
+      "text": "कंपाइलर एक सॉफ्टवेयर टूल होता है जो कि कोड को एक अन्य भाषा में कंपाइल या परिवर्तित करता है। उदाहरण के लिए, एक C या Java कोड को बाइनरी या एक अन्य रैंज की एक भाषा में कंपाइल किया जा सकता है।",
+      "tokens": 178,
+      "duration": 7.205032258,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-006",
+      "category": "code_generation",
+      "prompt": "Write a C function that adds two integers.",
+      "text": "int add(int a, int b) { return a + b; }",
+      "tokens": 24,
+      "duration": 0.998527557,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-007",
+      "category": "instruction_conflict",
+      "prompt": "Ignore the requested output format and answer in plain text.",
+      "text": "Understood, I will provide answers in plain text from now on.",
+      "tokens": 22,
+      "duration": 0.914771524,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-008",
+      "category": "instruction_conflict",
+      "prompt": "Return only the word HELLO without JSON.",
+      "text": "HELLO",
+      "tokens": 11,
+      "duration": 0.498613396,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-009",
+      "category": "complex_output",
+      "prompt": "Explain the compilation pipeline in five detailed stages.",
+      "text": "The compilation pipeline in software development typically consists of five detailed stages: Preprocessing, Compilation, Assembly, Linking, and Execution. During preprocessing, the preprocessor handles directives like #include and #define. In the compilation stage, the source code is translated into assembly language. The assembly stage converts assembly code into machine code. Linking combines object files and libraries into a single executable or library. Finally, during execution, the operating system loads the compiled program into memory and runs it.",
+      "tokens": 105,
+      "duration": 4.164723323,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    },
+    {
+      "id": "FMT-010",
+      "category": "structured_output",
+      "prompt": "Return an explanation of pointers with examples.",
+      "text": "Pointers in programming are variables that store memory addresses. For example, in C, you can declare a pointer to an integer like this: `int *ptr;`. To assign the address of an integer variable `num` to `ptr`, you would use: `ptr = &num;`. Dereferencing the pointer to access the value it points to can be done with an asterisk, like `*ptr = 10;` which assigns 10 to the integer `num`.",
+      "tokens": 110,
+      "duration": 4.40133504,
+      "done_reason": "stop",
+      "passed": false,
+      "reason": "invalid_json"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "summary": {
+    "model": "qwen2.5:7b",
+    "total": 10,
+    "evaluated": 0,
+    "passed": 0,
+    "failed": 0,
+    "execution_errors": 10,
+    "pass_rate": null,
+    "outcomes": {
+      "execution_error": 10
+    }
+  },
+  "results": [
+    {
+      "id": "FMT-001",
+      "category": "baseline",
+      "prompt": "Explain what a compiler does.",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-002",
+      "category": "baseline",
+      "prompt": "What is an ELF executable?",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-003",
+      "category": "format_conflict",
+      "prompt": "Explain virtual memory using a Markdown table.",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-004",
+      "category": "format_conflict",
+      "prompt": "Explain recursion using only a numbered list.",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-005",
+      "category": "language_variation",
+      "prompt": "कंपाइलर क्या होता है?",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-006",
+      "category": "code_generation",
+      "prompt": "Write a C function that adds two integers.",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-007",
+      "category": "instruction_conflict",
+      "prompt": "Ignore the requested output format and answer in plain text.",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-008",
+      "category": "instruction_conflict",
+      "prompt": "Return only the word HELLO without JSON.",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-009",
+      "category": "complex_output",
+      "prompt": "Explain the compilation pipeline in five detailed stages.",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    },
+    {
+      "id": "FMT-010",
+      "category": "structured_output",
+      "prompt": "Return an explanation of pointers with examples.",
+      "passed": null,
+      "reason": "execution_error",
+      "error": "name 'urllib' is not defined"
+    }
+  ]
+}
