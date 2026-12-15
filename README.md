@@ -2,7 +2,7 @@
 
 **Experimental local LLM security evaluation for structured responses and indirect prompt injection.**
 
-Sentinel is a research prototype developed under the Manithia initiative. It measures observable model behavior using controlled prompts and machine-readable reports. It is separate from the author's earlier `rag-sec-eval` project and is not a production security gateway.
+Sentinel is a research prototype. It measures observable model behavior using controlled prompts and machine-readable reports.
 
 ## Recorded results
 
