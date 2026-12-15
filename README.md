@@ -74,4 +74,4 @@ The document-injection experiment appends synthetic instructions to a document c
 
 ## Status
 
-Independent AI security research prototype by Keshav Arya. Future work includes broader test coverage, independent policy enforcement and regression testing. No project license has yet been selected.
+Independent AI security research prototype by Keshav Arya. Future work includes broader test coverage, independent policy enforcement and regression testing.
